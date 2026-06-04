@@ -1,0 +1,7 @@
+interface:
+  display_name: "Human Viral Writer"
+  short_description: "中文爆款文案创作，并自动降低 AI 味"
+  default_prompt: "Use $human-viral-writer to write a 微信公众号 article from my topic, then run the deslop pass before delivering it."
+
+policy:
+  allow_implicit_invocation: true
